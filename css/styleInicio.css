@@ -1,0 +1,135 @@
+body {
+    background: url('../img/baner.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color: #000; 
+}
+.sidebar {
+    position: fixed;
+    left: 0;
+    top: 80px;
+    height: calc(100% - 80px);
+    width: 250px;
+    background: rgba(64, 64, 64, 0.9);
+    color: #f73535;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.5);
+    z-index: 101;
+}
+        .sidebar a {
+            display: block;
+            color: #FF6B35;
+            text-decoration: none;
+            margin: 15px 0;
+            font-size: 1.2em;
+            font-weight: 500;
+        }
+        .sidebar a:hover {
+            color: #E55A2B;
+        }
+        .main-content {
+            margin-left: 250px;
+            margin-top: 70px;
+            padding: 20px;
+            min-height: 100vh;
+            color: #fff;
+        }
+        .toggle-btn {
+            display: none;
+            background: #FF6B35;
+            color: #000;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+        @media (max-width: 768px) {
+            .sidebar {
+                width: 200px;
+                top: 60px;
+                height: calc(100% - 60px);
+                transform: translateX(-100%);
+                transition: transform 0.3s;
+            }
+            .sidebar.open {
+                transform: translateX(0);
+            }
+            .main-content {
+                margin-left: 0;
+            }
+            .toggle-btn {
+                display: block;
+            }
+        }
+
+
+
+
+
+
+        /* --- ESTILOS DE PRESENTACIÓN DEL RESTAURANTE --- */
+
+/* Banner */
+.banner {
+    width: 100%;
+    height: 350px;
+    background-image: url("../img/banner-restaurante.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* Presentación */
+.presentacion {
+    margin-top: 20px;
+}
+
+.presentacion h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.presentacion p {
+    font-size: 18px;
+    color: #eebdbd;
+}
+
+/* Tarjetas */
+.cards-container {
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 280px;
+    background: #eea560;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(240, 117, 35, 0.89);
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card .info {
+    padding: 15px;
+}
+
+.card .info h3 {
+    margin-bottom: 8px;
+}
+
+.card .info p {
+    font-size: 14px;
+    color: #e9dada;
+}

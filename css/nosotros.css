@@ -1,0 +1,225 @@
+/* --- ESTILOS GENERALES --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #fafafa;
+}
+
+/* Contenedor principal */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* --- TÍTULO SECCIÓN --- */
+.nosotros-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.nosotros-title h2 {
+    font-size: 2.5rem;
+    color: #8B0000;
+    font-weight: bold;
+}
+
+.nosotros-title p {
+    font-size: 1.2rem;
+    color: #444;
+}
+
+/* --- GRID DE TARJETAS --- */
+.nosotros-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 35px;
+}
+
+/* --- TARJETAS --- */
+.nosotros-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.nosotros-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.nosotros-icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.nosotros-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #8B0000;
+}
+
+.nosotros-card p {
+    color: #555;
+}
+
+/* Botón */
+.btn.btn-primary {
+    display: inline-block;
+    margin-top: 14px;
+    background: #8B0000;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+    border: none;
+}
+
+.btn.btn-primary:hover {
+    background: #A00000;
+}
+
+/* --- MODALES --- */
+.modal-checkbox {
+    display: none;
+}
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.modal-checkbox:checked + .modal-overlay {
+    display: flex;
+}
+
+.modal-content {
+    background: #fff;
+    width: 90%;
+    max-width: 550px;
+    padding: 25px;
+    border-radius: 15px;
+    animation: fadeIn 0.3s ease;
+}
+
+.close-modal {
+    float: right;
+    font-size: 2rem;
+    cursor: pointer;
+    color: #A00000;
+}
+
+.modal-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.modal-price {
+    font-size: 0.9rem;
+    color: #999;
+    margin-top: -5px;
+}
+
+/* Texto modal */
+.modal-description {
+    color: #444;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+/* --- LISTA DE CARACTERÍSTICAS --- */
+.features-title {
+    font-weight: bold;
+    margin: 20px 0 10px;
+    color: #8B0000;
+}
+
+.features-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature-dot {
+    width: 12px;
+    height: 12px;
+    background: #8B0000;
+    border-radius: 50%;
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* RESPONSIVE — móviles */
+@media (max-width: 600px) {
+    .nosotros-card {
+        padding: 20px;
+    }
+
+    .modal-content {
+        padding: 20px;
+    }
+}
+/*banner*/
+.banner{
+    background-size: cover;
+    background-position: center;
+    height: 40vh;
+    background-image: linear-gradient(rgba(41, 1, 33, 0.4),
+    rgba(214, 50, 181, 0.4)),url("../img/Captura3.PNG");
+}
+.banner-container{
+    text-align: center;
+    padding: 4% 0;
+}
+.banner-container h1{
+    margin: 0;
+    color: white;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+    font-size: 60px;
+    font-weight: bold;
+}
+.banner-container p{
+    font-size: 30px;
+    color: white;
+    opacity: 0.7;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+/*Footer*/
+.footer{
+    background-color: darkmagenta;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    bottom: 0;
+    width: 100%;
+}
+.footer-container{
+    display: flex;
+    justify-content: space-around;
+}
